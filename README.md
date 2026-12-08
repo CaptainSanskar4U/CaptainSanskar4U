@@ -52,6 +52,19 @@ I enjoy keeping things simple, positive, and stress-free.
 
 <div align="center">─── ✦ ───</div>
 
+### 🏆 Certifications & Badges
+
+<div align="center">
+
+<a href="https://academy.claude.com/verify/843fd0482e348962963ad13a31643e9a" target="_blank">
+  <img src="https://img.shields.io/badge/Anthropic_Academy-MCP:_Advanced_Topics-1A1B27?style=for-the-badge&logo=anthropic&logoColor=D9A441&labelColor=D9A441" alt="Anthropic Academy — Model Context Protocol: Advanced topics" />
+</a>
+
+</div>
+
+<div align="center">─── ✦ ───</div>
+
+
 <details>
 <summary><i>psst… open if you're curious</i></summary>
 

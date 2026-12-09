@@ -60,7 +60,7 @@ I enjoy keeping things simple, positive, and stress-free.
   <img src="https://img.shields.io/badge/Anthropic_Academy-MCP:_Advanced_Topics-1A1B27?style=for-the-badge&logo=anthropic&logoColor=D9A441&labelColor=D9A441" alt="Anthropic Academy — Model Context Protocol: Advanced topics" />
 </a>
 <a href="https://academy.claude.com/verify/3ce44ef56ccb8688a87e056fe0408acd" target="_blank">
-  <img src="https://img.shields.io/badge/Claude_Academy-Verified_Certification-1A1B27?style=for-the-badge&logo=anthropic&logoColor=D9A441&labelColor=D9A441" alt="Claude Academy — Verified Certification" />
+  <img src="https://img.shields.io/badge/Claude_Academy-Verified_Certification-1A1B27?style=for-the-badge&logo=anthropic&logoColor=D9A441&labelColor=D9A441" alt="Claude Academy — Claude Code in action" />
 </a>
 
 </div>
